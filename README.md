@@ -8,7 +8,6 @@ The new website for [genesisbiotech.net](https://genesisbiotech.net/): a fast, c
 | --- | --- |
 | Home | `index.html` |
 | About | `about/index.html` |
-| Presentation | `about/presentation/index.html` |
 | Product applications | `product-applications/index.html` |
 | Advantages | `advantages/index.html` |
 | Contact | `contact/index.html` |
@@ -19,7 +18,6 @@ The page addresses match the old site, so existing links and search results keep
 
 - `assets/css/style.css`: all colors, fonts and layout. Brand colors are at the top (`--green`, `--blue`, `--navy`).
 - `assets/img/`: all pictures, optimized from the original site.
-- `assets/docs/genesis-biotech-presentation.pdf`: the company presentation.
 - `assets/fonts/`: Manrope (headings) and Inter (text), self-hosted. Both are free under the SIL Open Font License.
 
 ## Preview locally
