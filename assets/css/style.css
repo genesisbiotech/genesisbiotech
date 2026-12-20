@@ -123,7 +123,7 @@ ul { padding-left: 1.2em; }
 }
 .nav a:hover { background: var(--bg-soft); color: var(--ink); }
 .nav a[aria-current="page"] { color: var(--green-dark); }
-.nav .btn { margin-left: 10px; padding: 11px 22px; }
+.nav .btn, .nav .btn[aria-current="page"] { margin-left: 10px; padding: 11px 22px; color: #fff; }
 .nav .btn:hover { background: var(--green-dark); color: #fff; }
 .nav-toggle {
   display: none; background: none; border: 0; padding: 10px; cursor: pointer;
