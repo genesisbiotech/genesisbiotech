@@ -9,19 +9,19 @@
     });
   }
 
-  // Fade sections in as they scroll into view
+  // Current year in the footer
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  // Fade sections in as they scroll into view.
+  // Content stays visible if this script or IntersectionObserver is unavailable.
   var items = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) {
-    items.forEach(function (el) { el.classList.add('visible'); });
-    return;
-  }
+  if (!('IntersectionObserver' in window) || !items.length) return;
+  document.documentElement.classList.add('reveal-ready');
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
   items.forEach(function (el) { io.observe(el); });
-
-  var year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
 })();
